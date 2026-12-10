@@ -99,6 +99,9 @@ jobs:
       - name: Validate Docker image runtime users
         run: make test-container-git-user
 
+      - name: Validate PostgreSQL client major
+        run: make test-container-postgres-client
+
   publish-image:
     runs-on: ubuntu-latest
     needs: build-and-test

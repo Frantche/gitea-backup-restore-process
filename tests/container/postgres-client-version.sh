@@ -2,7 +2,7 @@
 set -euo pipefail
 
 image="${IMAGE:-testimage:pr}"
-expected_major="${EXPECTED_PG_MAJOR:-18}"
+expected_major="${EXPECTED_PG_MAJOR:-19}"
 
 version="$(docker run --rm --entrypoint pg_dump "$image" --version)"
 if [[ "$version" != "pg_dump (PostgreSQL) ${expected_major}."* ]]; then

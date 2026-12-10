@@ -18,7 +18,7 @@ ARG DEBIAN_FRONTEND=noninteractive
 # Keep the client at the newest PostgreSQL server major supported by this image.
 # Newer pg_dump clients can dump older supported servers, but older clients
 # refuse to dump newer servers.
-ARG PG_MAJOR=18
+ARG PG_MAJOR=19
 
 # Base tools + add the official PostgreSQL APT repo (PGDG) for up-to-date clients
 RUN apt-get update && apt-get install -y --no-install-recommends \
