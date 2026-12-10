@@ -124,7 +124,7 @@ Uses `mysqldump` and `mysql` commands. Requires MySQL client tools.
 
 ### PostgreSQL
 Uses `pg_dump` and `psql` commands. The container image ships PostgreSQL client
-18 so it can back up PostgreSQL 18 servers as well as older supported majors.
+19 so it can back up PostgreSQL 19 servers as well as older supported majors.
 
 ## Development
 
