@@ -186,6 +186,8 @@ github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.2 h1:bv5wiQvwL27c/gdQ
 github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.2/go.mod h1:asxTmNNc13MmnvjaIH2p66WFDnYNpYTgvIyvvVE28b4=
 github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.3 h1:ETVCvOfRLRmyZdBTc1ujrhCE9Bgi2aWraO+u3W1Gmyk=
 github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.3/go.mod h1:wm+ZhtQEPPgQrCLaB6EzePZoWtRm50t1mMZPiZ4WezU=
+github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.4 h1:+ZH0WGLyd4o2D8ZLuAw3fra5guk+LzbBvt/4zMk+atM=
+github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.4/go.mod h1:gviCxaSj/ypIr7QUGMci8D5M/ze1FPjqNO/MFbbIFn4=
 github.com/aws/aws-sdk-go-v2/config v1.31.5 h1:wsZr2kq1XeKU/D2QDcW5xEB1zHPdHAuQqnR0yaygAQQ=
 github.com/aws/aws-sdk-go-v2/config v1.31.5/go.mod h1:IpXejRuSIyOSCyT4BomfIJ5gWRcDoX/NJaAHh9Cp8jE=
 github.com/aws/aws-sdk-go-v2/config v1.31.6 h1:a1t8fXY4GT4xjyJExz4knbuoxSCacB5hT/WgtfPyLjo=
@@ -774,6 +776,8 @@ github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.42 h1:AZ1f4AiKt4sZS5MGp4io
 github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.42/go.mod h1:xYZb9NPKbnp1zUehQ02DOQ0GXjC7jbE5hhsKzbEp7LA=
 github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.43 h1:+q4e11TJIwqZyUshfYtl/TcFkxqVK4R0L58mCROGnzA=
 github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.43/go.mod h1:4n2Ttr3ajfh7S0xBs1foExOFkxkymqqxIJJCkq252Rg=
+github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.44 h1:3TtW4E5oFRzLHb5SB/VbPViXBEX4QTI8t3QJI3XFSTc=
+github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.44/go.mod h1:8nJxTv2s451oW7Ewy8fF8SEXEkQ4S++peeaPpoa7FUs=
 github.com/aws/aws-sdk-go-v2/internal/configsources v1.4.5 h1:d45S2DqHZOkHu0uLUW92VdBoT5v0hh3EyR+DzMEh3ag=
 github.com/aws/aws-sdk-go-v2/internal/configsources v1.4.5/go.mod h1:G6e/dR2c2huh6JmIo9SXysjuLuDDGWMeYGibfW2ZrXg=
 github.com/aws/aws-sdk-go-v2/internal/configsources v1.4.6 h1:uF68eJA6+S9iVr9WgX1NaRGyQ/6MdIyc4JNUo6TN1FA=
@@ -1326,6 +1330,8 @@ github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.21 h1:aFCq0HRx/U1xJ
 github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.21/go.mod h1:dR2N5vXM2W30Q6HxY8hoDyJwQK1X7/60vdZDR35scrE=
 github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.22 h1:xqpbAWfvlFvHVxas3jwAPQbZQlOPB/uE3SV2zLiBwz0=
 github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.22/go.mod h1:eQwqYewf5rS+Y6b2+GPnTZtw3+hTheO7Te8bjGjY2Lw=
+github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.23 h1:e78Y+M8MMVLyW0Fn8/hs11Q2leBvGeRbmChvMtK47yA=
+github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.23/go.mod h1:6Yxb/seSvYYEWvdsMQVL/osHYlR/ke3lDcuMdQjp4e8=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.13.5 h1:Cx1M/UUgYu9UCQnIMKaOhkVaFvLy1HneD6T4sS/DlKg=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.13.5/go.mod h1:fTRNLgrTvPpEzGqc9QkeO4hu/3ng+mdtUbL8shUwXz4=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.13.6 h1:LHS1YAIJXJ4K9zS+1d/xa9JAA9sL2QyXIQCQFQW/X08=
@@ -1558,6 +1564,8 @@ github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.21.2 h1:Dj8IAXPET3/G5S
 github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.21.2/go.mod h1:fZZmE9FYwXPq/ov/+olCKdGQSq8NWgIGX54dO8zPedQ=
 github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.21.3 h1:jBPGE7f+jSsbMnvkXhP1RVujZeQRVfzmgNF98s1Gx6o=
 github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.21.3/go.mod h1:78fgnCQ9cOROGry8oyDkYCqLDdrbmOFoa/pOI6jbhlE=
+github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.21.4 h1:T+TRqGfH92sBq1EIIefLYwrKor2v3UaE2EnRPCn/Wbw=
+github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.21.4/go.mod h1:mDb3MplQ7u5/04mXRfrCT7KZTXOGGgfgOkNrIeJMLX8=
 github.com/aws/aws-sdk-go-v2/service/s3 v1.87.2 h1:HNAbIp6VXmtKR+JuDmywGcRc3kYoIGT9y4a2Zg9bSTQ=
 github.com/aws/aws-sdk-go-v2/service/s3 v1.87.2/go.mod h1:6VSEglrPCTx7gi7Z7l/CtqSgbnFr1N6UJ6+Ik+vjuEo=
 github.com/aws/aws-sdk-go-v2/service/s3 v1.87.3 h1:ETkfWcXP2KNPLecaDa++5bsQhCRa5M5sLUJa5DWYIIg=
@@ -1754,6 +1762,8 @@ github.com/aws/aws-sdk-go-v2/service/s3 v1.119.3 h1:WpAurLw13ea7H9uSlwnzR6Xw/Hch
 github.com/aws/aws-sdk-go-v2/service/s3 v1.119.3/go.mod h1:0TMkwHwoY6WohgS/DXmesvCxo/G0g5JjwAl8kN3YoFQ=
 github.com/aws/aws-sdk-go-v2/service/s3 v1.119.4 h1:Z7GYax8V4YP6gLo0fRPLmULA5B4eHpBjgwHfLB3Wt+k=
 github.com/aws/aws-sdk-go-v2/service/s3 v1.119.4/go.mod h1:u93C78Wq7bjyvArWRXKzF0FpoI7BtK/huhy90yROpL0=
+github.com/aws/aws-sdk-go-v2/service/s3 v1.119.5 h1:e12A05Wu9AVQyW5yaovx6LVHX2SzyG7rgsHzzQuEXYQ=
+github.com/aws/aws-sdk-go-v2/service/s3 v1.119.5/go.mod h1:3iCgp6GQoMdSpDqdbBKrgFL5Qpat1/BwFVpjYjqWz1s=
 github.com/aws/aws-sdk-go-v2/service/signin v1.0.1 h1:BDgIUYGEo5TkayOWv/oBLPphWwNm/A91AebUjAu5L5g=
 github.com/aws/aws-sdk-go-v2/service/signin v1.0.1/go.mod h1:iS6EPmNeqCsGo+xQmXv0jIMjyYtQfnwg36zl2FwEouk=
 github.com/aws/aws-sdk-go-v2/service/signin v1.0.2 h1:MxMBdKTYBjPQChlJhi4qlEueqB1p1KcbTEa7tD5aqPs=
