@@ -3,7 +3,7 @@ module github.com/Frantche/gitea-backup-restore-process
 go 1.27.4
 
 require (
-	github.com/aws/aws-sdk-go-v2 v1.51.4
+	github.com/aws/aws-sdk-go-v2 v1.51.5
 	github.com/aws/aws-sdk-go-v2/config v1.34.5
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.5
 	github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.44
