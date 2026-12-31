@@ -116,6 +116,8 @@ github.com/aws/aws-sdk-go-v2 v1.51.3 h1:14CcycgaTGjTgoz1PMQKpPQzZek+nYAOEjS5D4Fw
 github.com/aws/aws-sdk-go-v2 v1.51.3/go.mod h1:vEBE0Fa9dZbcbdV0CEo4AsVPH1yq5N7/J0ATL+cNrr8=
 github.com/aws/aws-sdk-go-v2 v1.51.4 h1:GlwLeoRkWwnPuTeQtDUeU4czLjZVcvqamX1bNWpMWgM=
 github.com/aws/aws-sdk-go-v2 v1.51.4/go.mod h1:2gmK0xucibOai5nN6h1dtS9iQdD+c2qRDehFyBzDab0=
+github.com/aws/aws-sdk-go-v2 v1.51.5 h1:Zq8QcM2sF9Jh6HxGigq+JOuWZUDrHPQRBhgN23/eZGE=
+github.com/aws/aws-sdk-go-v2 v1.51.5/go.mod h1:2gmK0xucibOai5nN6h1dtS9iQdD+c2qRDehFyBzDab0=
 github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.1 h1:i8p8P4diljCr60PpJp6qZXNlgX4m2yQFpYk+9ZT+J4E=
 github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.1/go.mod h1:ddqbooRZYNoJ2dsTwOty16rM+/Aqmk/GOXrK8cg7V00=
 github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.2 h1:t9yYsydLYNBk9cJ73rgPhPWqOh/52fcWDQB5b1JsKSY=
